@@ -1,0 +1,2 @@
+// Placeholder — SPM 需要至少一个 resource 文件
+// 实际资源（yt-dlp 二进制 / whisper 模型）在运行时下载到 ~/Library/Application Support/DouyinCollector/

@@ -1,0 +1,26 @@
+# Swift / Xcode / SPM
+.build/
+.swiftpm/
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+build/
+Package.resolved
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 防御性兜底:即便敏感配置被误放到项目里,也不会被 commit
+# (实际配置都在 ~/.leif/douyin-collector/ 下,不应该出现在项目目录)
+accounts.json
+llm.json
+providers.json
+*.cookies
+cookies.txt
+*.cookie
+.env
+.env.*

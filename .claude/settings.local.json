@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(swift build *)",
+      "Bash(swift package *)",
+      "Bash(nm .build/arm64-apple-macosx/debug/Modules/DouyinCollectorUI.swiftmodule/arm64-apple-macosx.swiftinterface)",
+      "Bash(file .build/arm64-apple-macosx/debug/Modules/DouyinCollectorUI.swiftmodule/*)",
+      "Bash(nm .build/arm64-apple-macosx/debug/Modules/DouyinCollectorUI.swiftmodule)",
+      "Bash(python3 -c \"import sys, json; d = json.load\\(sys.stdin\\); print\\(json.dumps\\([t for t in d['targets'] if t['name'] in ['DouyinCollector', 'DouyinCollectorUI']], indent=2, ensure_ascii=False\\)\\)\")",
+      "Bash(swiftc -I .build/arm64-apple-macosx/debug/Modules -target arm64-apple-macosx15.0 -typecheck /tmp/test_import.swift)",
+      "Bash(python3 -m json.tool)",
+      "Bash(swift --version)",
+      "Bash(xcrun --find swift)",
+      "Bash(xcrun swift *)",
+      "Bash(xcodebuild -version)",
+      "Bash(kill 19089 19960)",
+      "Bash(chmod +x tools/generate-icon.sh)",
+      "Bash(./tools/generate-icon.sh)",
+      "Bash(./build-app.sh)",
+      "WebSearch",
+      "WebFetch(domain:platform.openai.com)",
+      "Bash(swift test *)",
+      "Bash(set -o pipefail)",
+      "Bash(xcodebuild -scheme DouyinCollector -quiet build)",
+      "Bash(.build/debug/DouyinCollector)",
+      "Bash(kill %1)",
+      "Bash(wait)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:docs.rs)",
+      "WebFetch(domain:gitee.com)",
+      "WebFetch(domain:deepwiki.com)",
+      "Bash(/usr/bin/log show *)"
+    ]
+  }
+}
